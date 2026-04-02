@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign up | Hodor Commerce</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-page">
+  <header class="top-nav auth-nav">
+    <div class="nav-brand">Hodor Commerce</div>
+    <div class="nav-actions">
+      <a class="btn btn-secondary" href="/login.html">Login</a>
+    </div>
+  </header>
+
+  <main class="auth-shell">
+    <section class="auth-card">
+      <h1>Create account</h1>
+      <p>Sign up to use AI shopping recommendations.</p>
+      <form id="signupForm" class="auth-form">
+        <label>Name
+          <input id="signupName" type="text" autocomplete="name" required />
+        </label>
+        <label>Email
+          <input id="signupEmail" type="email" autocomplete="email" required />
+        </label>
+        <label>Password
+          <input id="signupPassword" type="password" autocomplete="new-password" minlength="6" required />
+        </label>
+        <button class="btn" type="submit">Create account</button>
+      </form>
+      <p class="auth-foot">Already have an account? <a href="/login.html">Login</a></p>
+      <p id="authMessage" class="auth-message"></p>
+    </section>
+  </main>
+
+  <script src="auth.js" defer></script>
+</body>
+</html>

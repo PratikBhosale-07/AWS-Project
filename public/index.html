@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-commerce AI Avatar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ================= NAV ================= -->
+  <header class="top-nav">
+    <div class="nav-brand">Hodor Commerce</div>
+    <div class="nav-actions">
+      <span id="authUserName" class="nav-user"></span>
+      <button id="navLogoutBtn" class="btn btn-secondary" type="button">Logout</button>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <div class="app-shell with-nav">
+
+    <!-- ================= AVATAR ================= -->
+    <section class="avatar-panel">
+      <h1>AI Shopping Avatar</h1>
+
+      <div class="avatar-stage" id="avatarStage">
+        <img id="backgroundImg" class="bg-layer" src="avatar-images/background1.jpeg" alt="Background" />
+
+        <div class="head-wrapper">
+          <img id="hair-back" class="avatar-layer" src="avatar-images/hair_B.png" alt="" />
+          <img id="face" class="avatar-layer" src="avatar-images/Face.png" alt="" />
+          <img id="eyes" class="avatar-layer" src="avatar-images/Eyes.png" alt="" />
+          <img id="mouth" class="avatar-layer" src="avatar-images/mouths/A.png" alt="Mouth" />
+          <img id="eyebrows" class="avatar-layer" src="avatar-images/Eyebrows.png" alt="" />
+          <img id="hair-front" class="avatar-layer" src="avatar-images/Hair_F.png" alt="" />
+        </div>
+
+        <div class="thinking-state" id="thinkingOverlay">
+          <img src="avatar-images/thinking.png" alt="Thinking" />
+        </div>
+      </div>
+
+      <div class="avatar-controls">
+        <button id="micBtn" class="btn" type="button">Start Mic</button>
+        <button id="muteBtn" class="btn btn-secondary" type="button">Unmuted</button>
+      </div>
+
+      <p id="voiceStatus" class="voice-status">Mic idle</p>
+    </section>
+
+    <!-- ================= CHAT ================= -->
+    <section class="chat-panel">
+
+      <div class="chat-header">
+        <h2>Chat</h2>
+        <p>Ask for products, comparisons, or upload an image.</p>
+      </div>
+
+      <!-- MESSAGES -->
+      <div id="chatMessages" class="chat-messages"></div>
+
+      <!-- ================= INPUT ROW ================= -->
+      <form id="chatForm" class="chat-input-row">
+
+        <!-- PLUS BUTTON -->
+        <button type="button" id="uploadTrigger" class="btn btn-icon">+</button>
+
+        <!-- HIDDEN FILE INPUT -->
+        <input type="file" id="imageInput" accept="image/*" hidden />
+
+        <!-- TEXT INPUT -->
+        <input 
+          id="chatInput" 
+          type="text" 
+          placeholder="Type your message..." 
+          autocomplete="off" 
+          required 
+        />
+
+        <!-- SEND -->
+        <button class="btn" type="submit">Send</button>
+
+      </form>
+
+    </section>
+
+  </div>
+
+  <script src="app.js" defer></script>
+
+</body>
+</html>
