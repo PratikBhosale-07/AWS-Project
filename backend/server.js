@@ -35,7 +35,8 @@ app.use(express.static(path.join(__dirname, "../public")));
 // ============================
 
 // auth routes
-app.use("/auth", authRoutes);
+//app.use("/auth", authRoutes);
+app.use("/api/auth", authRoutes);
 
 // AI routes
 app.use("/api", chatRoutes);
