@@ -1,5 +1,5 @@
-const API_BASE = "http://localhost:5000";
-
+//const API_BASE = "http://localhost:5000";
+const API_BASE = "http://52.221.209.162:3000/api";
 // ================= MESSAGE =================
 function showMessage(msg, type = "error") {
   const el = document.getElementById("authMessage");

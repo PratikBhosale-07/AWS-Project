@@ -1,0 +1,289 @@
+# 🧠 Hodor AI E-commerce Assistant
+
+## 📌 Project Overview
+
+Hodor is an AI-powered e-commerce assistant designed to help users discover, compare, and purchase products through natural conversation, voice input, and image-based search.
+
+The system combines multiple AI models, real-time product scraping, and an interactive avatar interface to create a seamless shopping experience.
+
+---
+
+## 🎯 Objectives
+
+* Provide a conversational shopping assistant
+* Enable product discovery via text, voice, and images
+* Show real-time product prices across multiple stores
+* Deliver an engaging avatar-based user interface
+* Deploy a scalable system using AWS
+
+---
+
+## 🏗️ System Architecture
+
+```
+User (Web App)
+   ↓
+Frontend (HTML + JS Avatar UI)
+   ↓
+Backend API (Node.js)
+   ↓
+AI Layer (Kimi + Qwen)
+   ↓
+Scraper Layer (Python)
+   ↓
+Database (RDS)
+```
+
+---
+
+## 🧩 Tech Stack
+
+### 🔹 Frontend
+
+* HTML, CSS, JavaScript
+* Avatar UI (layered images)
+* Speech Recognition (STT)
+* Speech Synthesis (TTS)
+
+### 🔹 Backend
+
+* Node.js + Express
+* REST API
+* Rule-based execution engine
+
+### 🔹 AI Models
+
+* **Kimi K2** → Main reasoning & intent detection
+* **Qwen** → Image recognition (product detection)
+
+### 🔹 Scraper
+
+* Python (requests + parsing)
+* Typesense API (Flash.co data source)
+
+### 🔹 Database
+
+* MySQL (AWS RDS)
+* Stores user authentication & memory
+
+### 🔹 Cloud (AWS)
+
+* S3 → Frontend hosting
+* EC2 → Backend + Scraper
+* RDS → Database
+
+---
+
+## ⚙️ Core Features
+
+### 💬 Chat-based Shopping
+
+* Natural conversation with AI
+* Product recommendations
+
+### 🔍 Product Discovery
+
+* Fetch products using scraper
+* Filter products based on user needs
+
+### 💰 Price Comparison
+
+* Multi-store pricing
+* Buy links (Amazon, Flipkart, etc.)
+
+### 🖼️ Image Search
+
+* Upload product image
+* Qwen detects product
+* Backend fetches matching items
+
+### 🎤 Voice Interaction
+
+* Speech-to-Text (user input)
+* Text-to-Speech (AI response)
+
+### 🧑 Avatar System
+
+* Talking avatar
+* Lip-sync animation
+* Interactive UI
+
+---
+
+## 🧠 AI Rule System
+
+The system uses structured rules:
+
+```
+{1, query} → Fetch products  
+{2, query} → Fetch store details  
+{3, filters} → Filter products  
+{4} → Show store options  
+{5} → TTS  
+{6} → Stop conversation  
+```
+
+AI generates rules → backend executes → UI renders results.
+
+---
+
+## 📁 Project Structure
+
+```
+project/
+│
+├── frontend/
+│   ├── index.html
+│   ├── app.js
+│   ├── styles.css
+│   └── avatar-images/
+│
+├── backend/
+│   ├── server.js
+│   ├── routes/
+│   ├── controllers/
+│   │   └── aiController.js
+│   ├── services/
+│   │   ├── kimi.js
+│   │   ├── qwen.js
+│   │   └── scraper.js
+│   ├── utils/
+│   │   ├── promptBuilder.js
+│   │   └── memoryStore.js
+│
+├── python/
+│   ├── scrape_pg1.py
+│   └── scrape_pg2.py
+│
+└── .env
+```
+
+---
+
+## ✅ What We Have Completed
+
+### ✔ Backend
+
+* AI controller with rule execution
+* Integration with Kimi & Qwen
+* Scraper integration
+* Memory system
+
+### ✔ Frontend
+
+* Chat UI
+* Product grid (3 per row)
+* Modal popup (Show More)
+* Store comparison UI
+* Buy buttons
+
+### ✔ AI System
+
+* Dual-model architecture
+* Strict rule-based prompt system
+* Intent detection
+
+### ✔ Scraper
+
+* Product listing (Page 1)
+* Store details (Page 2)
+
+### ✔ UX Improvements
+
+* Loading animations
+* Typing effect
+* Modal interactions
+* Avatar UI
+
+### ✔ Voice System
+
+* STT (Speech recognition)
+* TTS (Speech synthesis)
+* Basic lip sync
+
+---
+
+## 🚧 What Needs To Be Done Next
+
+### 🔥 1. AWS Deployment (In Progress)
+
+* Deploy frontend on S3
+* Deploy backend on EC2
+* Connect RDS
+
+---
+
+### 🔥 2. Production Improvements
+
+* Use Nginx (reverse proxy)
+* Add HTTPS (SSL)
+* Add domain (Route53)
+
+---
+
+### 🔥 3. AI Improvements
+
+* Better prompt tuning
+* Context memory enhancement
+* Personalized recommendations
+
+---
+
+### 🔥 4. Avatar Enhancements
+
+* Realistic lip sync (audio-based)
+* Facial expressions
+* Idle animations
+
+---
+
+### 🔥 5. UI Enhancements
+
+* Highlight cheapest price
+* “Best Deal” badge
+* Sorting & filtering
+* Product comparison view
+
+---
+
+### 🔥 6. Performance Optimization
+
+* Cache scraper results
+* Reduce API latency
+* Optimize image loading
+
+---
+
+## 🚀 Future Scope
+
+* Mobile app version
+* Voice-only assistant
+* Integration with real e-commerce APIs
+* AI-based product reviews summarization
+* Multi-language support
+
+---
+
+## 🧠 Conclusion
+
+Hodor is a full-stack AI-powered shopping assistant that combines:
+
+* Conversational AI
+* Real-time data scraping
+* Voice + visual interaction
+* Cloud deployment
+
+It demonstrates strong skills in:
+
+* AI system design
+* Full-stack development
+* Cloud architecture
+* User experience design
+
+---
+
+## 📌 Author
+
+Developed as part of an advanced AI + Full Stack + AWS project.
+
+---
