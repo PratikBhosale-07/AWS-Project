@@ -1,5 +1,5 @@
 //const API_BASE = "http://localhost:5000";
-const API_BASE = "http://52.221.209.162:3000/api";
+const API_BASE = "http://47.130.152.187:3000/api";
 // ================= MESSAGE =================
 function showMessage(msg, type = "error") {
   const el = document.getElementById("authMessage");
@@ -24,7 +24,7 @@ if (signupForm) {
       const res = await fetch(`${API_BASE}/auth/signup`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, password })
+        body: JSON.stringify({ name, email, password }),
       });
 
       const data = await res.json();
@@ -36,7 +36,6 @@ if (signupForm) {
       setTimeout(() => {
         window.location.href = "/login.html";
       }, 1200);
-
     } catch (err) {
       console.error(err);
       showMessage("Server error");
@@ -58,7 +57,7 @@ if (loginForm) {
       const res = await fetch(`${API_BASE}/auth/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, password })
+        body: JSON.stringify({ email, password }),
       });
 
       const data = await res.json();
@@ -73,7 +72,6 @@ if (loginForm) {
       setTimeout(() => {
         window.location.href = "/index.html";
       }, 1000);
-
     } catch (err) {
       console.error(err);
       showMessage("Server error");
